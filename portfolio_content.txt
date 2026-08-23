@@ -1,0 +1,64 @@
+NAME:
+Khandaker Musabbir Ashad
+
+TITLE:
+CSE|IUT
+
+ABOUT:
+
+Hi, I’m Musabbir Ashad, a Computer Science and Engineering student passionate about software development, problem solving, and building innovative projects.
+
+I work with C, C++, Java, Python, JavaScript, SQL, and JavaFX with a strong foundation in Data Structures & Algorithms, databases, and computer networking. I enjoy turning ideas into practical applications, participating in hackathons and team projects, and continuously exploring new technologies.
+
+Currently, I’m focused on becoming a versatile software engineer by strengthening my fundamentals, building real-world projects, and learning modern technologies such as the MERN stack and game development.
+
+I love learning, building, and solving problems that actuallly matter in real world.
+
+
+SKILLS:
+C
+C++
+Java
+Python
+JavaScript
+PostgreSql
+DSA
+...
+
+PROJECTS:
+
+Project 1:
+Name: A day in July
+Description: A gaming project done during 1st year and motivation taken from the historic July uprising.
+Technologies: C, Raylib etc
+GitHub: https://github.com/A-Day-in-July/game_main
+
+Project 2:
+Name: Alphen
+Description: A console-based application that helps users create and manage organized workout plans. The system focuses on providing a simple, gym-like planning experience through easy text commands. Users can create accounts, build workout routines using structured workout objects, and save or load their plans. Premium access options are included for extended functionality.
+Technologies: 
+C++ — Core application development
+Object-Oriented Programming (OOP) — Workout, User, Plan, and Premium access modeling
+STL (Standard Template Library) — Data management using vectors, maps, etc.
+File I/O — Saving and loading workout plans
+Data Structures — Organizing workout and user information
+Console/CLI — User interaction through text-based commands
+GitHub: https://github.com/KajPariNa/Alphen
+
+Project 3(Ongoing):
+Name: Rabitah
+More to follow soon...
+
+HACKATHONS:
+Participated in IUT Codesprint 2025 
+2026 National ICT Fest, IUT
+
+EDUCATION:
+SSC|2021|Model Academy|5.00
+HSC|2023|Notre Dame College|5.00
+Currently studying in 2-2 in Islamic University of Technology(IUT)
+
+CONTACT ME:
+Email:musabbirashad@iut-dhaka.edu
+LinkedIn:https://www.linkedin.com/in/musabbir-ashad-32a66a336/
+GitHub:https://github.com/auvrox61

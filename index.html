@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Khandaker Musabbir Ashad — CSE student at IUT, software developer, and problem solver." />
+  <meta name="author" content="Khandaker Musabbir Ashad" />
+  <title>Musabbir Ashad | Portfolio</title>
+
+  <!-- Google Fonts — tech-savvy combination -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Network Background Canvas for Dynamic Pathfinding Effects -->
+  <canvas id="network-bg"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">my_portfolio</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hackathons">Hackathons</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Khandaker Musabbir Ashad</h1>
+      <p class="hero-tagline">
+        <span class="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-subtitle">Computer Science and Engineering Student at Islamic University of Technology (IUT)</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:musabbirashad@iut-dhaka.edu" class="hero-social-link" aria-label="Email">
+          <!-- SVG: Email / Envelope -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Email</span>
+        </a>
+        <a href="https://github.com/auvrox61" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">
+          <!-- SVG: GitHub -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/musabbir-ashad-32a66a336/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn">
+          <!-- SVG: LinkedIn -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-wrapper">
+        <img src="portfolio_image_me.jpeg" alt="Photo of Musabbir Ashad" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">01.</span> About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Hi, I'm <strong>Musabbir Ashad</strong>, a Computer Science and Engineering student
+            passionate about software development, problem solving, and building innovative projects.
+          </p>
+          <p>
+            I work with <strong>C, C++, Java, Python, JavaScript, SQL,</strong> and <strong>JavaFX</strong>
+            with a strong foundation in Data Structures &amp; Algorithms, databases, and computer networking.
+          </p>
+          <p>
+            Currently, I'm focused on becoming a versatile software engineer by strengthening my fundamentals,
+            building real-world projects, and learning modern technologies such as the
+            <strong>MERN stack</strong> and <strong>game development</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section id="education">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">02.</span> Education</h2>
+      
+      <div class="dijkstra-container">
+        <div class="dijkstra-graph">
+          <div class="graph-line">
+            <div class="graph-line-fill" id="path-fill"></div>
+          </div>
+          
+          <div class="graph-node" data-target="ssc" data-percent="0">
+            <div class="node-pulse"></div>
+            <div class="node-core">1</div>
+            <div class="node-title">Point 1</div>
+          </div>
+          
+          <div class="graph-node" data-target="hsc" data-percent="50">
+            <div class="node-pulse"></div>
+            <div class="node-core">2</div>
+            <div class="node-title">Point 2</div>
+          </div>
+          
+          <div class="graph-node" data-target="uni" data-percent="100">
+            <div class="node-pulse"></div>
+            <div class="node-core">3</div>
+            <div class="node-title">Point 3</div>
+          </div>
+        </div>
+        
+        <div class="dijkstra-panel">
+          <div id="panel-default" class="panel-content active">
+            <div class="radar-icon">
+              <!-- SVG Radar/Pulse -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M2 12h20"/><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <p>Awaiting Node Selection...</p>
+            <small>Hover over a point to calculate path and fetch data</small>
+          </div>
+          
+          <div id="panel-ssc" class="panel-content">
+            <div class="panel-logo-wrap"><img src="model_academy.png" alt="Model Academy Logo" class="panel-logo"></div>
+            <h3 class="panel-inst">Model Academy, Mirpur, Dhaka</h3>
+            <p class="panel-deg">SSC</p>
+            <div class="panel-meta">
+              <span class="meta-tag">GPA: 5.00</span>
+              <span class="meta-tag">Year: 2021</span>
+            </div>
+          </div>
+          
+          <div id="panel-hsc" class="panel-content">
+            <div class="panel-logo-wrap"><img src="Notre_Dame_College,_Dhaka_Monogram.svg.webp" alt="Notre Dame College Logo" class="panel-logo"></div>
+            <h3 class="panel-inst">Notre Dame College, Dhaka</h3>
+            <p class="panel-deg">HSC</p>
+            <div class="panel-meta">
+              <span class="meta-tag">GPA: 5.00</span>
+              <span class="meta-tag">Year: 2023</span>
+            </div>
+          </div>
+          
+          <div id="panel-uni" class="panel-content">
+            <div class="panel-logo-wrap"><img src="iut_logo.jpg" alt="IUT Logo" class="panel-logo"></div>
+            <h3 class="panel-inst">Islamic University of Technology (IUT)</h3>
+            <p class="panel-deg">B.Sc. in Computer Science and Engineering</p>
+            <div class="panel-meta">
+              <span class="meta-tag">Current Status: Semester 2-2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">03.</span> Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category card-anim tech-anim">
+          <h3>
+            <!-- SVG: Code bracket icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Languages
+          </h3>
+          <div class="skill-badges">
+            <span class="badge">C</span>
+            <span class="badge">C++</span>
+            <span class="badge">Java</span>
+            <span class="badge">Python</span>
+            <span class="badge">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-category card-anim tech-anim">
+          <h3>
+            <!-- SVG: Layers / stack icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            Core Fundamentals
+          </h3>
+          <div class="skill-badges">
+            <span class="badge">Data Structures &amp; Algorithms (DSA)</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">JavaFX</span>
+          </div>
+        </div>
+
+        <div class="skill-category card-anim tech-anim">
+          <h3>
+            <!-- SVG: Wrench / tools icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            Tools &amp; Platforms
+          </h3>
+          <div class="skill-badges">
+            <span class="badge">Git &amp; GitHub</span>
+            <span class="badge">Linux / CLI</span>
+            <span class="badge">VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">04.</span> Projects</h2>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card card-anim tech-anim">
+          <div class="project-image">
+            <img src="a_day_in_july_organization_img.png" alt="A Day in July — game screenshot" />
+            <div class="project-overlay">
+              <a href="https://github.com/A-Day-in-July/game_main" target="_blank" rel="noopener noreferrer" class="project-overlay-link" aria-label="View on GitHub">
+                <!-- SVG: GitHub -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://github.com/A-Day-in-July/game_main" target="_blank" rel="noopener noreferrer" class="project-overlay-link" aria-label="External link">
+                <!-- SVG: External link -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">A Day in July</h3>
+            <p class="project-description">
+              A gaming project built during 1st year with motivation taken from the historic July uprising.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">C</span>
+              <span class="tech-tag">Raylib</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/A-Day-in-July/game_main" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Repository</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card card-anim tech-anim">
+          <div class="project-image">
+            <img src="alphen_organization_img.png" alt="Alphen — workout planner" />
+            <div class="project-overlay">
+              <a href="https://github.com/KajPariNa/Alphen" target="_blank" rel="noopener noreferrer" class="project-overlay-link" aria-label="View on GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://github.com/KajPariNa/Alphen" target="_blank" rel="noopener noreferrer" class="project-overlay-link" aria-label="External link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-name">Alphen</h3>
+            <p class="project-description">
+              A console-based application that helps users create and manage organized workout plans using custom text commands.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">STL</span>
+              <span class="tech-tag">File I/O</span>
+              <span class="tech-tag">Data Structures</span>
+              <span class="tech-tag">CLI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KajPariNa/Alphen" target="_blank" rel="noopener noreferrer" class="project-repo-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>Repository</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 — Ongoing -->
+        <article class="project-card project-ongoing card-anim tech-anim">
+          <div class="project-image project-image-placeholder">
+            <img src="rabitah_organization_img.jpeg" alt="Rabitah — ongoing project" />
+            <div class="project-overlay">
+              <span class="ongoing-label">🚧 In Progress</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-badge">Ongoing</div>
+            <h3 class="project-name">Rabitah</h3>
+            <p class="project-description">
+              Future work in progress.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag tag-wip">In Development</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HACKATHONS ========== -->
+  <section id="hackathons">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">05.</span> Hackathons</h2>
+      <div class="hackathons-grid">
+
+        <!-- Hackathon 1 -->
+        <div class="hackathon-card card-anim tech-anim">
+          <div class="hackathon-image">
+            <img src="codeSprint_image.png" alt="IUT Codesprint" />
+          </div>
+          <div class="hackathon-info">
+            <h3>IUT Codesprint</h3>
+            <span class="hackathon-detail">
+              <!-- SVG: Trophy -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              Participant
+            </span>
+          </div>
+        </div>
+
+        <!-- Hackathon 2 -->
+        <div class="hackathon-card card-anim tech-anim">
+          <div class="hackathon-image">
+            <img src="national_ict_fest_image.jpg" alt="2026 National ICT Fest, IUT" />
+          </div>
+          <div class="hackathon-info">
+            <h3>2026 National ICT Fest, IUT</h3>
+            <span class="hackathon-detail">
+              <!-- SVG: Trophy -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              Participant
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="section-container">
+      <h2 class="section-title"><span class="title-number">06.</span> Get in Touch</h2>
+      <p class="contact-intro">
+        I'm always open to new opportunities, collaborations, or just a friendly hello.
+        Feel free to reach out!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:musabbirashad@iut-dhaka.edu" class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>musabbirashad@iut-dhaka.edu</span>
+        </a>
+        <a href="https://www.linkedin.com/in/musabbir-ashad-32a66a336/" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/auvrox61" target="_blank" rel="noopener noreferrer" class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <p>&copy; 2026 Khandaker Musabbir Ashad. All rights reserved.</p>
+  </footer>
+
+  <!-- Main JS (to be added later) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
